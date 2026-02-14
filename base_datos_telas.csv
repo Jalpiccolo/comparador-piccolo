@@ -1,4 +1,4 @@
-﻿ID_Producto,Nombre_Tela,URL_Imagen,Color_Hexadecimal,Color_RGB,Categoria_Color
+ID_Producto,Nombre_Tela,URL_Imagen,Color_Hexadecimal,Color_RGB,Categoria_Color
 tela-810-39,Tela 810 39,https://piccolo.com.co/wp-content/uploads/2025/10/Tela-810-39.jpg,#5d6445,"(93, 100, 69)",Verde
 tela-810-42,Tela 810 42,https://piccolo.com.co/wp-content/uploads/2025/10/Tela-810-42.jpg,#922d3a,"(146, 45, 58)",Rojo/Rosado
 tela-810-41,Tela 810 41,https://piccolo.com.co/wp-content/uploads/2025/10/Tela-810-41.jpg,#24457f,"(36, 69, 127)",Azul
@@ -141,8 +141,6 @@ tela-151-16,Tela 151 16,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-1
 tela-151-19,Tela 151 19,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-151-19.jpg,#896a66,"(137, 106, 102)",Rojo/Rosado
 tela-151-17,Tela 151 17,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-151-17.jpg,#828b93,"(130, 139, 147)",Azul
 tela-151-18,Tela 151 18,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-151-18.jpg,#6993a9,"(105, 147, 169)",Azul
-panel-noel-merry-christmas,Panel Noel Merry Christmas,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Noel-Merry-Christmas-1.jpg,#a1807b,"(161, 128, 123)",Rojo/Rosado
-panel-de-navidad-x-6-escenas,Panel de Navidad x 6 Escenas,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Navidad-x-6-Escenas-1.jpg,#878484,"(135, 132, 132)",Rojo/Rosado
 tela-2709,Tela 2709,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-2709-2.jpg,#8d846a,"(141, 132, 106)",Rojo/Rosado
 tela-2709-1,Tela 2709 1,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-2709-1-1.jpg,#5f935e,"(95, 147, 94)",Verde
 tela-1209,Tela 1209,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-1209-5.jpg,#cfc3ad,"(207, 195, 173)",Naranja/Amarillo
@@ -150,33 +148,7 @@ tela-1209-2,Tela 1209 2,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-1
 tela-1209-3,Tela 1209 3,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-1209-3-1.jpg,#9f8175,"(159, 129, 117)",Rojo/Rosado
 tela-1209-1,Tela 1209 1,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-1209-1-1.jpg,#9d898f,"(157, 137, 143)",Rojo/Rosado
 tela-1209-4,Tela 1209 4,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-1209-4-1.jpg,#d5d6d1,"(213, 214, 209)",Blanco/Claro
-panel-cojines-de-noeles-x4,Panel Cojines de Noeles x4,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Cojines-de-Noeles-x4-1.jpg,#877878,"(135, 120, 120)",Rojo/Rosado
-panel-personajes-de-la-natividad,Panel Personajes de la Natividad,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Personajes-Natividad-1.jpg,#656c76,"(101, 108, 118)",Azul
-panel-halowee-chimenea,Panel Halowee Chimenea,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Haloween-Chimenea-1.jpg,#6e788e,"(110, 120, 142)",Azul
-panel-cojines-haloween-x6,Panel Cojines Haloween x6,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Cojines-Haloween-x6-1.jpg,#776568,"(119, 101, 104)",Rojo/Rosado
-panel-cojines-navidenos-x6,Panel Cojines Navideños x6,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Cojines-Navidenos-1.jpg,#776d68,"(119, 109, 104)",Rojo/Rosado
-panel-gnomos-granjeros,Panel Gnomos Granjeros,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Gnomos-Granjeros-1.jpg,#a29996,"(162, 153, 150)",Naranja/Amarillo
-panel-natividad-morenos,Panel Natividad Morenos,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Natividad-Morena-1.jpg,#817d8f,"(129, 125, 143)",Azul
-panel-cojines-de-maquinas-de-coser,Panel Cojines de Maquinas de Coser,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Cojines-de-maquinas-de-Coser-1.jpg,#989aa1,"(152, 154, 161)",Azul
-panel-de-natividad-blancos,Panel de Natividad Blancos,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Natividad-Blanca-1.jpg,#687189,"(104, 113, 137)",Azul
-panel-cuadros-de-costura,Panel Cuadros de Costura,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-de-Cuadros-de-Costura-1.jpg,#a49e9d,"(164, 158, 157)",Naranja/Amarillo
 tela-1608,Tela 1608,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-1608-1.jpeg,#e4c49a,"(228, 196, 154)",Naranja/Amarillo
-panel-osos-x3,Panel Osos x3,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-osos-x3-Piccolo-1.jpg,#818082,"(129, 128, 130)",Azul
-sagrada-familia-1,Sagrada Familia 1,https://piccolo.com.co/wp-content/uploads/2024/01/Sagrada-Familia-1-1.jpg,#778491,"(119, 132, 145)",Azul
-sagrada-familia-2,Sagrada Familia 2,https://piccolo.com.co/wp-content/uploads/2024/01/Sagrada-Familia-2-1.jpg,#a18f84,"(161, 143, 132)",Rojo/Rosado
-panel-hohoho,Panel Hohoho,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Hohoho-1.jpg,#afb4ba,"(175, 180, 186)",Azul
-panel-ventana-nieves,Panel Ventana Nieves,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Ventana-Nieves-1.jpg,#8c9a89,"(140, 154, 137)",Verde
-panel-de-nieves-x15,Panel de Nieves x15,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-de-Nieves-x15-1.jpg,#a7b1b4,"(167, 177, 180)",Azul
-panel-reyes-magos,Panel Reyes Magos,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Reyes-Magos-1.jpg,#767a90,"(118, 122, 144)",Azul
-panel-pure-simple,Panel Pure & Simple,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Pure-Simple-1.jpg,#838985,"(131, 137, 133)",Verde
-panel-navidad-vintage,Panel Navidad Vintage,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Navidad-Vintage-1.jpg,#ada495,"(173, 164, 149)",Naranja/Amarillo
-panel-papa-noel-carruage,Panel Papa Noel Carruage,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Papa-Noel-Carruage-1.jpg,#98989e,"(152, 152, 158)",Azul
-panel-nieve-plantas,Panel Nieve Plantas,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Nieve-Plantas-1.jpg,#9a9394,"(154, 147, 148)",Rojo/Rosado
-panel-costura-4,Panel Costura 4,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Costura-4-1.jpg,#8c929e,"(140, 146, 158)",Azul
-panel-accesorios-de-costura,Panel Accesorios de Costura,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Accesorios-de-Costura-3-1.jpg,#9699a2,"(150, 153, 162)",Azul
-panel-gallos-x6,Panel Gallos x6,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-gallos-x6-1.jpg,#998f8d,"(153, 143, 141)",Rojo/Rosado
-panel-perros,Panel Perros,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-perros-1.jpg,#95a2a8,"(149, 162, 168)",Azul
-panel-gallos-x15,Panel Gallos x15,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-gallos-x15-1.jpg,#9b928c,"(155, 146, 140)",Rojo/Rosado
 tela-506-10,Tela 506 10,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-506-10-1.jpg,#7d6a62,"(125, 106, 98)",Rojo/Rosado
 tela-506-7,Tela 506 7,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-506-7-1.jpg,#617f60,"(97, 127, 96)",Verde
 tela-506-4,Tela 506 4,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-506-4-1.jpg,#a5a04e,"(165, 160, 78)",Naranja/Amarillo
@@ -294,16 +266,6 @@ tela-1807-1,Tela 1807 1,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-1
 tela-1807-3,Tela 1807 3,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-1807-3.jpg,#b59e99,"(181, 158, 153)",Naranja/Amarillo
 tela-1807-5,Tela 1807 5,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-1807-5.jpg,#d1cdcb,"(209, 205, 203)",Blanco/Claro
 tela-1807-8,Tela 1807 8,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-1807-8.jpg,#c1adac,"(193, 173, 172)",Naranja/Amarillo
-panel-noel-con-regalos,Panel Noel con Regalos,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Noel-con-Regalos-web-Piccolo.jpg,#a69993,"(166, 153, 147)",Naranja/Amarillo
-panel-x-4-noeles,Panel x 4 Noeles,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-x-4-Noeles-web-Piccolo.jpg,#92979e,"(146, 151, 158)",Azul
-panel-noel-en-la-ventana,Panel Noel en la Ventana,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Noel-en-la-ventana-web-Piccolo.jpg,#9f9898,"(159, 152, 152)",Naranja/Amarillo
-panel-noel-nieve-y-pinguino,Panel Noel Nieve y Pinguino,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Noel-Nieve-y-Pinguino-web-Piccolo.jpg,#b6b4ab,"(182, 180, 171)",Naranja/Amarillo
-panel-merry-christmas,Panel Merry Christmas,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Merry-Christmas-web-Piccolo.jpg,#90959b,"(144, 149, 155)",Azul
-panel-x-9-noeles,Panel x 9 Noeles,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-x-9-Noeles-web-Piccolo.jpg,#b2afac,"(178, 175, 172)",Naranja/Amarillo
-panel-natividad,Panel Natividad,https://piccolo.com.co/wp-content/uploads/2024/01/Natividad-web-Piccolo.jpg,#8fa5ac,"(143, 165, 172)",Azul
-panel-natividad-ninos,Panel Natividad Niños,https://piccolo.com.co/wp-content/uploads/2024/01/Natividad-Ninos-web-Piccolo.jpg,#9fa6b0,"(159, 166, 176)",Azul
-panel-de-noel-con-nieve,Panel de Noel con Nieve,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-de-Noel-con-Nieve-web-Piccolo.jpg,#b2a99e,"(178, 169, 158)",Naranja/Amarillo
-panel-familia-de-nieves,Panel Familia de Nieves,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Familia-de-Nieves-web-Piccolo.jpg,#c0afb1,"(192, 175, 177)",Naranja/Amarillo
 tela-614-26,Tela 614 26,https://piccolo.com.co/wp-content/uploads/2024/01/tela-614-26.jpg,#828282,"(130, 130, 130)",Multicolor/Otro
 tela-614-25,tela 614 25,https://piccolo.com.co/wp-content/uploads/2024/01/tela-614-25.jpeg,#b7bcbf,"(183, 188, 191)",Azul
 tela-614-16,Tela 614 16,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-614-16.jpg,#273f65,"(39, 63, 101)",Azul
@@ -370,7 +332,6 @@ tela-241-002,Tela 241-002,https://piccolo.com.co/wp-content/uploads/2024/01/Tela
 tela-241-012,Tela 241-012,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-241-012.jpg,#eee9d4,"(238, 233, 212)",Blanco/Claro
 tela-241-009,Tela 241-009,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-241-009.jpg,#d8d2ce,"(216, 210, 206)",Blanco/Claro
 tela-241-006,Tela 241-006,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-241-006.jpg,#ced9db,"(206, 217, 219)",Blanco/Claro
-panel-2510,Panel 2510,https://piccolo.com.co/wp-content/uploads/2024/01/panel-2510.jpg,#baa6aa,"(186, 166, 170)",Naranja/Amarillo
 tela-2510-001,Tela 2510-001,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-2510-001.jpg,#ced2d0,"(206, 210, 208)",Blanco/Claro
 tela-610022,tela 610022,https://piccolo.com.co/wp-content/uploads/2024/01/tela-610022-1.jpg,#aec1b7,"(174, 193, 183)",Verde
 tela-608019,tela 608019,https://piccolo.com.co/wp-content/uploads/2024/01/tela-608019.jpg,#a7becf,"(167, 190, 207)",Azul
@@ -608,14 +569,6 @@ tela-1207-32,Tela-1207-32,https://piccolo.com.co/wp-content/uploads/2024/01/Tela
 tela-1207-33,Tela-1207-33,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-1207-33-1.jpg,#6ca8cb,"(108, 168, 203)",Azul
 tela-1207-34,Tela-1207-34,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-1207-34-1.jpg,#979a89,"(151, 154, 137)",Verde
 tela-1207-35,Tela-1207-35,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-1207-35-1.jpg,#7b7b65,"(123, 123, 101)",Multicolor/Otro
-panel-oso,Panel-oso,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-oso-1.jpg,#bcbcb0,"(188, 188, 176)",Multicolor/Otro
-panel-nieves-piccolo,Panel-Nieves-Piccolo,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Nieves-Piccolo-1.jpg,#adb5b6,"(173, 181, 182)",Azul
-panel-noel-vintage,Panel-Noel-vintage,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Noel-vintage-1.jpg,#c8b9ab,"(200, 185, 171)",Naranja/Amarillo
-panel-nieves-piccolo-2,Panel-Nieves-Piccolo-2,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Nieves-Piccolo-2-1.jpg,#b9b8b1,"(185, 184, 177)",Naranja/Amarillo
-panel-noeles-en-cuero,Panel-Noeles-en-cuero,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Noeles-en-cuero-1.jpg,#c3c1b7,"(195, 193, 183)",Naranja/Amarillo
-panel-pareja-de-noeles,Panel-Pareja-de-Noeles,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Pareja-de-Noeles-1.jpg,#cac8c1,"(202, 200, 193)",Naranja/Amarillo
-panel-angeles,Panel-Angeles,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Angeles-1.jpg,#daddd7,"(218, 221, 215)",Blanco/Claro
-paneles-518-1,Paneles-518-1,https://piccolo.com.co/wp-content/uploads/2024/01/paneles-518-1-1.jpg,#d9bfc2,"(217, 191, 194)",Naranja/Amarillo
 tela-indi-azul,Tela-Indi-azul,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-Indi-azul-1.jpg,#95969c,"(149, 150, 156)",Azul
 tela-indi-fucsia,Tela-Indi-Fucsia,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-Indi-roja-1.jpg,#af8f99,"(175, 143, 153)",Rojo/Rosado
 tela-indi-verde,Tela-Indi-verde,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-Indi-verde-1-271x300.jpg,#739486,"(115, 148, 134)",Verde
@@ -661,12 +614,6 @@ tela-1602-56,Tela-1602-56,https://piccolo.com.co/wp-content/uploads/2024/01/Tela
 tela-1602-57,Tela-1602-57,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-1602-57-1.jpg,#cea8a4,"(206, 168, 164)",Naranja/Amarillo
 tela-1602-58,Tela-1602-58,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-1602-58-1.jpg,#9da489,"(157, 164, 137)",Verde
 tela-1602-59,Tela-1602-59,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-1602-59-1.jpg,#716f61,"(113, 111, 97)",Rojo/Rosado
-panel-bebes,Panel-bebes,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-bebes-1.jpg,#95ada9,"(149, 173, 169)",Verde
-panel-virgen-de-guadalupe,Panel-Virgen-de-Guadalupe,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Viger-de-Guadalupe-1.jpg,#6d6b60,"(109, 107, 96)",Rojo/Rosado
-panel-gallinas-1,Panel-Gallinas-1,https://piccolo.com.co/wp-content/uploads/2024/01/Panle-Gallinas-1-1.jpg,#858161,"(133, 129, 97)",Rojo/Rosado
-panel-costura-1,Panel-Costura-1,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Costura-1-1.jpg,#7d897e,"(125, 137, 126)",Verde
-panel-costura-2,Panel-Costura-2,https://piccolo.com.co/wp-content/uploads/2024/01/Panel-Costura-2-1.jpg,#909287,"(144, 146, 135)",Verde
-panel-gallinas-2,Panel-Gallinas-2,https://piccolo.com.co/wp-content/uploads/2024/01/Panle-Gallinas-2-1.jpg,#847961,"(132, 121, 97)",Rojo/Rosado
 tela-102-42,Tela-102-42,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-102-42-1.jpg,#b1ae8a,"(177, 174, 138)",Naranja/Amarillo
 tp-111-19,TP-111-19,https://piccolo.com.co/wp-content/uploads/2024/01/TP-111-19-1.jpg,#db6264,"(219, 98, 100)",Rojo/Rosado
 tp-111-20,TP-111-20,https://piccolo.com.co/wp-content/uploads/2024/01/TP-111-20-1.jpg,#e2ce86,"(226, 206, 134)",Naranja/Amarillo
@@ -817,7 +764,6 @@ tela-107-10,Tela-107-10,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-1
 110-2902-61,110-2902-61,https://piccolo.com.co/wp-content/uploads/2024/01/TELAS-2902-61-1.jpg,#8c6d6b,"(140, 109, 107)",Rojo/Rosado
 110-2902-22,110-2902-22,https://piccolo.com.co/wp-content/uploads/2024/01/TELAS-2902-22-1.jpg,#b3bec7,"(179, 190, 199)",Azul
 110-911-20,110-911-20,https://piccolo.com.co/wp-content/uploads/2024/01/110-911-20-1.jpg,#dad9d9,"(218, 217, 217)",Blanco/Claro
-fannel-110-911,fannel-110-911,https://piccolo.com.co/wp-content/uploads/2024/01/fannel-110-911-3-1.jpg,#9d9b60,"(157, 155, 96)",Naranja/Amarillo
 tp-2108-63,TP-2108-63,https://piccolo.com.co/wp-content/uploads/2024/01/TP-2108-63-1.jpg,#57645f,"(87, 100, 95)",Verde
 tp-2108-69,TP-2108-69,https://piccolo.com.co/wp-content/uploads/2024/01/TP-2108-69-1.jpg,#cf9582,"(207, 149, 130)",Rojo/Rosado
 tp-2108-72,TP-2108-72,https://piccolo.com.co/wp-content/uploads/2024/01/TP-2108-72-1.jpg,#b32b34,"(179, 43, 52)",Rojo/Rosado
@@ -882,7 +828,6 @@ tela-110-514-15,tela-110-514-15,https://piccolo.com.co/wp-content/uploads/2024/0
 tela-108-1,TELA-108-1,https://piccolo.com.co/wp-content/uploads/2024/01/TELA-108-1-1.jpg,#a97a87,"(169, 122, 135)",Rojo/Rosado
 tela-86-1,TELA-86-1,https://piccolo.com.co/wp-content/uploads/2024/01/TELA-86-1-1.jpg,#c4173f,"(196, 23, 63)",Rojo/Rosado
 tela-81-1,TELA-81-1,https://piccolo.com.co/wp-content/uploads/2024/01/TELA-81-1-1.jpg,#c67e40,"(198, 126, 64)",Rojo/Rosado
-sam_1408,SAM_1408,https://piccolo.com.co/wp-content/uploads/2024/01/SAM_1408-1.jpg,#aaa6a5,"(170, 166, 165)",Naranja/Amarillo
 tela-151-9,Tela 151 9,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-151-9.jpg,#abb5ab,"(171, 181, 171)",Verde
 tela-151-2,Tela 151 2,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-151-2.jpg,#b9bdc3,"(185, 189, 195)",Azul
 tela-151-4,Tela 151 4,https://piccolo.com.co/wp-content/uploads/2024/01/Tela-151-4.jpg,#a0958a,"(160, 149, 138)",Rojo/Rosado
