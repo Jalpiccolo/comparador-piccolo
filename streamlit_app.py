@@ -7,6 +7,7 @@ from sklearn.cluster import KMeans
 from skimage import color
 import requests
 from io import BytesIO
+import colorsys
 
 # --- CONFIGURACIÓN DE PÁGINA ---
 st.set_page_config(
@@ -104,10 +105,24 @@ st.markdown(f"""
 
 @st.cache_data
 def load_data():
-    """Carga y limpia el dataset de telas."""
+    """Carga y limpia el dataset de telas buscando en varias ubicaciones."""
+    possible_paths = ["base_datos_telas.csv", "Agregar a Carrito/base_datos_telas.csv", "../base_datos_telas.csv"]
+    df = pd.DataFrame()
+    success_path = None
+    
+    for path in possible_paths:
+        try:
+            df = pd.read_csv(path)
+            success_path = path
+            break
+        except FileNotFoundError:
+            continue
+            
+    if df.empty:
+        st.error(f"Error: No se encontró 'base_datos_telas.csv' en {possible_paths}")
+        return pd.DataFrame()
+
     try:
-        df = pd.read_csv("base_datos_telas.csv")
-        
         # Parsear la columna Color_RGB que viene como string "(R, G, B)"
         def parse_rgb(rgb_str):
             try:
@@ -121,17 +136,16 @@ def load_data():
 
         df['rgb_tuple'] = df['Color_RGB'].apply(parse_rgb)
         
+        # Asegurar que ID_Producto sea string y no tenga decimales
+        if 'ID_Producto' in df.columns:
+            df['ID_Producto'] = df['ID_Producto'].astype(str).replace(r'\.0$', '', regex=True)
+        
         # Eliminar filas con RGB inválido
         df = df.dropna(subset=['rgb_tuple'])
         
-        # Convertir a array numpy para cálculos rápidos
-        # Normalizamos a 0-1 para skimage si es necesario, pero deltaE de skimage suele manejar Lab 
-        # La conversión RGB a Lab requiere sRGB normalizado (0-1) o uint8 ???
-        # skimage.color.rgb2lab espera floats [0,1] o uint8 [0,255]. Retorna Lab.
-        
         return df
     except Exception as e:
-        st.error(f"Error al cargar la base de datos: {e}")
+        st.error(f"Error al procesar la base de datos: {e}")
         return pd.DataFrame()
 
 def extract_colors(image, k=5):
@@ -200,15 +214,43 @@ def get_closest_fabrics(target_rgb, fabric_df, n=2):
     
     return top_matches
 
+def calcular_complementario(rgb):
+    """
+    Calcula el color complementario rotando 180 grados en el espacio HSV.
+    rgb: tupla (R, G, B) 0-255
+    """
+    # Normalizar a 0-1
+    r, g, b = [x / 255.0 for x in rgb]
+    
+    # RGB a HSV
+    h, s, v = colorsys.rgb_to_hsv(r, g, b)
+    
+    # Rotar 180 grados (0.5 en escala 0-1)
+    h = (h + 0.5) % 1.0
+    
+    # HSV a RGB
+    r_c, g_c, b_c = colorsys.hsv_to_rgb(h, s, v)
+    
+    # Devolver a 0-255
+    return (int(r_c * 255), int(g_c * 255), int(b_c * 255))
+
 # --- INTERFAZ PRINCIPAL ---
 
 # Sidebar
 with st.sidebar:
-    try:
-        st.image("logo-piccolo.png", use_column_width=True)
-    except:
+    logo_paths = ["logo-piccolo.png", "Agregar a Carrito/logo-piccolo.png", "../logo-piccolo.png"]
+    logo_found = False
+    for lp in logo_paths:
+        try:
+            st.image(lp, width="stretch")
+            logo_found = True
+            break
+        except:
+            continue
+    
+    if not logo_found:
         st.title("Piccolo")
-        st.warning("Logo no encontrado (logo-piccolo.png)")
+        st.warning(f"Logo no encontrado en {logo_paths}")
     
     st.markdown("### 🧵 Tu asistente de costura")
     st.info("""
@@ -246,7 +288,7 @@ if uploaded_file is not None and not df_telas.empty:
         
         col_img, col_data = st.columns([1, 2])
         with col_img:
-            st.image(image, caption="Tu Proyecto", use_column_width=True)
+            st.image(image, caption="Tu Proyecto", width="stretch")
         
         progress_bar.progress(30)
         
@@ -260,21 +302,27 @@ if uploaded_file is not None and not df_telas.empty:
         
         st.subheader("🎨 Tu Paleta y Recomendaciones")
         
-        # Iterar sobre los 5 colores detectados
-        for i, color_rgb in enumerate(dominant_colors):
-            matches = get_closest_fabrics(tuple(color_rgb), df_telas, n=2)
+        # Crear Pestañas
+        tab_similares, tab_contrastes = st.tabs(["🧵 Telas Similares", "🌈 Telas Contrastantes"])
+
+        # Función auxiliar para renderizar una fila de resultados
+        def render_result_row(i, color_rgb, fabric_df, is_contrast=False):
+            target = calcular_complementario(color_rgb) if is_contrast else color_rgb
+            matches = get_closest_fabrics(tuple(target), fabric_df, n=2)
             
-            # Crear un contenedor visual para cada "Fila" de resultados
             with st.container():
                 st.markdown("---")
                 cols = st.columns([1, 2, 2])
                 
-                # Columna 1: Color Detectado
+                # Columna 1: Color Detectado / Objetivo
                 with cols[0]:
                     hex_color = '#%02x%02x%02x' % tuple(color_rgb)
-                    st.markdown(f"**Color Detectado #{i+1}**")
-                    st.markdown(f'<div class="color-swatch" style="background-color: {hex_color};"></div>', unsafe_allow_html=True)
-                    st.caption(f"RGB: {tuple(color_rgb)}")
+                    label = "Color Detectado" if not is_contrast else "Contraste Ideal"
+                    st.markdown(f"**{label} #{i+1}**")
+                    
+                    actual_display_color = '#%02x%02x%02x' % tuple(target)
+                    st.markdown(f'<div class="color-swatch" style="background-color: {actual_display_color};"></div>', unsafe_allow_html=True)
+                    st.caption(f"RGB: {tuple(target)}")
 
                 # Columnas 2 y 3: Recomendaciones
                 if not matches.empty:
@@ -282,16 +330,39 @@ if uploaded_file is not None and not df_telas.empty:
                         with cols[idx+1]:
                             st.markdown(f"**Sugerencia {idx+1}**")
                             
-                            # Tarjeta HTML
+                            # Tarjeta HTML (Imagen y Nombre)
                             card_html = f"""
                             <div class="product-card">
                                 <img src="{row['URL_Imagen']}" class="product-img" onerror="this.src='https://via.placeholder.com/150?text=No+Image'">
                                 <p style="font-weight:600; margin-bottom:5px;">{row['Nombre_Tela']}</p>
                                 <p style="font-size:0.8em; color:gray;">Match: {100 - min(row['delta_e'], 100):.1f}%</p>
-                                <a href="{row['URL_Imagen']}" target="_blank" style="text-decoration:none; color:{BRAND_GREEN}; font-size:0.9em;">Ver Imagen Grande</a>
                             </div>
                             """
                             st.markdown(card_html, unsafe_allow_html=True)
+                            
+                            # Botón de Carrito (WooCommerce)
+                            id_prod = row.get('ID_Producto', '')
+                            nombre_tela = row['Nombre_Tela']
+                            
+                            if id_prod and id_prod != 'nan':
+                                product_url = f"https://piccolo.com.co/producto/{id_prod}/"
+                            else:
+                                # Fallback a búsqueda
+                                product_url = f"https://piccolo.com.co/?s={nombre_tela.replace(' ', '+')}"
+                            
+                            st.link_button("🛍️ Ver Producto", product_url, use_container_width=True)
+
+        # Contenido de la pestaña Similares
+        with tab_similares:
+            st.markdown("#### Colores que armonizan perfectamente con tu foto")
+            for i, color_rgb in enumerate(dominant_colors):
+                render_result_row(i, color_rgb, df_telas, is_contrast=False)
+
+        # Contenido de la pestaña Contrastantes
+        with tab_contrastes:
+            st.markdown("#### Colores opuestos para un diseño con más impacto")
+            for i, color_rgb in enumerate(dominant_colors):
+                render_result_row(i, color_rgb, df_telas, is_contrast=True)
 
         progress_bar.progress(100)
         status_text.success("¡Análisis completado!")
